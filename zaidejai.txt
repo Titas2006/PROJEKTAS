@@ -1,0 +1,15 @@
+1;Mantas Kalnietis;Kauno Zalgiris;28;310;145;82
+2;Rokas Jokubaitis;Barcelona;30;365;172;74
+3;Jonas Valanciunas;New Orleans Pelicans;35;580;74;340
+4;Domantas Sabonis;Sacramento Kings;40;790;310;520
+5;Ignas Brazdeikis;Olympiacos;26;285;58;96
+6;Mindaugas Kuzminskas;AEK Athens;32;410;61;155
+7;Tomas Dimsa;Kauno Zalgiris;29;235;72;65
+8;Edgaras Ulanovas;Kauno Zalgiris;31;360;88;140
+9;Arnas Butkevicius;Kauno Zalgiris;27;210;69;126
+10;Laurynas Birutis;Kauno Zalgiris;25;260;35;150
+11;Deividas Sirvydis;Lietkabelis;30;420;70;105
+12;Margiris Normantas;Rytas Vilnius;33;390;120;92
+13;Gytis Masiulis;Rytas Vilnius;31;335;55;180
+14;Eimantas Bendzius;Dinamo Sassari;28;450;48;110
+15;Azuolas Tubelis;Neptunas Klaipeda;29;500;65;245
